@@ -10,7 +10,7 @@ A responsive single-property website for Bala Krishna, HM6W+XWQ Anegudde, Karnat
 
 ## Included
 - Single-property home page (not a hotel marketplace)
-- Studio, 1 RK and two individually selectable 1 BHK units
+- Studio, 1 RK and Three individually selectable 1 BHK units
 - Responsive design
 - Click-to-call and WhatsApp enquiry links
 - Date, guest and stay-duration enquiry form
