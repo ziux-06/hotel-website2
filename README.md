@@ -1,6 +1,6 @@
-# Bala Krishna hotel website
+# IndiraBalaKrishna hotel website
 
-A responsive single-property website for Bala Krishna, HM6W+XWQ Anegudde, Karnataka. It presents a Studio, a 1 RK, two 1 BHK units and direct phone/WhatsApp enquiries at +91 7483905327.
+A responsive single-property website for Bala Krishna, HM6W+XWQ Anegudde, Karnataka. It presents a Studio, a 1 RK, Three 1 BHK units and direct phone/WhatsApp enquiries at +91 7483905327.
 
 ## Run in VS Code
 1. Install Node.js LTS.
